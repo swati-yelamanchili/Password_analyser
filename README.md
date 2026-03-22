@@ -231,16 +231,6 @@ The tests cover:
 - Add CI for automated test runs on GitHub
 - Build a small web UI with Flask or FastAPI
 
-## Why This Is A Good Portfolio Project
-
-This project demonstrates:
-
-- modular Python project structure
-- CLI design and user-oriented output formatting
-- pattern-based text analysis
-- external API integration with privacy-conscious querying
-- resilient error handling for optional dependencies
-- automated testing across both business logic and CLI behavior
 
 ## License
 
